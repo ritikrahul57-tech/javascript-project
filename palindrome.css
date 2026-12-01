@@ -1,0 +1,12 @@
+.hero {
+    border: 2px solid black;
+    background-image: url("../html/image/paper2.jpg");
+    margin-left: 50px;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+.main {
+    text-align: center;
+}
