@@ -21,3 +21,5 @@ function check(){
     input.value = ""
 
 }
+
+console.log("hello world")
